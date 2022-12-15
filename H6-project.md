@@ -8,7 +8,7 @@
 
         TABLE 1 Question and Answers
 
-      | Sl.No| Questions| Answers| Objectives/Functions/Constraints|
+      | Sl.No| Questions| Answers| Objectives Functions Constraints|
       |-----|-----|------|--------------|
 
     
