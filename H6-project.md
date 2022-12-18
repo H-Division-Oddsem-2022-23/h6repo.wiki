@@ -30,6 +30,15 @@ Table 2 : Observation from a literary survey
 |4| Materials to be used | light weight and eco-friendly|
 |5| Budget/cost | minimum budget| 
 
-|2|   
+##  1.3 Identifying Client Objective
+_Step 1 prepare a list of client objectives_
+
+Table 3 : Objectives Identified
+|Sl.no|Objectives|
+|---|-----|
+|1| Machine should be semiautomatic|
+|2|Machine should be user friendly|
+|3|Machine should have a good battery life |
+|4| Machine should have a good capacity for products|
 
     
