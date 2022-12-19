@@ -16,7 +16,7 @@
  |4|How many Kgs should the machine hold| | constraint|
  |5|Should the machine be user friendly| Yes| Objective|
  |6|What is the budget to build the machine |less or equal to 4000rs|Constraint|
- |7| An other features you want to add | | Function|
+ |7| An other features you want to add | machine should beep everytime it scans a product | Function|
 
 ## 1.2 Basic survey and requirements.
 
