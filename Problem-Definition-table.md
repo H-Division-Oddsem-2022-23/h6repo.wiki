@@ -25,8 +25,8 @@ Table 2 : Observation from a literary survey
 |Slno|Observation from survey|Requirements|
 |---|-----|------|
 |1|Weight of the machine|Easily carriable and lightweight|
-|2| | | |
-|3| No of Kgs /lits it should hold |  |
+|2| battery life |  battery should survive until 3hrs| 
+|3| No of Kgs /lits it should hold | 20 to 25 kgs  |
 |4| Materials to be used | light weight and eco-friendly|
 |5| Budget/cost | minimum budget| 
 
@@ -40,5 +40,5 @@ Table 3 : Objectives Identified
 |2|Machine should be user friendly|
 |3|Machine should have a good battery life |
 |4| Machine should have a good capacity for products|
-
+|5| Machine should be light weight|
     
