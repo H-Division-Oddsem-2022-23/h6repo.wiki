@@ -41,4 +41,35 @@ Table 3 : Objectives Identified
 |3|Machine should have a good battery life |
 |4| Machine should have a good capacity for products|
 |5| Machine should be light weight|
+
+Problem definition version 1.1 : Design a semiautomatic Smart Trolley which moves when we press a button and is user friendly
+    and lightweight
+
+
+### 1.4 Identifying constraints
+Step 1 : Prepare a list of design constraints
+
+Table 4 - Identified constraints
+|Sl.no|Constraints|
+|----|-----|
+|1|machine weight|
+|2|Dimensions|
+|3|capacity|
+|4|Battery life|
+|5|no of customers per charge|
+|6|cost of machine under 4000rs|
+
+Problem definition version 1.2 :    
+
+### 1.5 Establish functions
+Step 1 ; Prepare a list of designed functions
+Table 5 : Identified functions
+|Sl.no|Functions|
+|---|-----|
+|1|Hold the items|
+|2|move when button is pressed|
+|3|beep when overloaded|
+|4|    |
+|5|   |
+|6|   |
     
