@@ -1,5 +1,5 @@
 PUGH CHART
-|Design Objectives|weight|Design 1(varun)|Design 2(Maithili)|Design 3(Shreya)|Design 4(shravani)|
+|Design Objectives|weight|Design 1(varun)|Design 2(Maithili)|Design 3(Shravani)|Design 4(shreya)|
 |-----------------|-----------|------------|--------------|-------------|---------------|
 |Asesthetics|4|++|+|datum|-|
 |Cost|3|++|++|datum|-|
