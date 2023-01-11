@@ -5,9 +5,9 @@ PUGH CHART
 |Cost|3|++|++|datum|-|
 |Installation|2|++|-|datum|+|
 |Safety|8|++|+|datum|+|
-|Ease of use|4|+|+|datum|++|
+|Ease of use|4|-|+|datum|++|
 |Maintanance|5|+|--|datum|-|
 |Space|5|++|+|datum|+|
 |+ Score|      |49|25|0|21|
-|- Score|         |8|13|0|18|
-|Total|  | 30|12|0|3|
+|- Score|         |4|13|0|18|
+|Total|  | 49|12|0|3|
