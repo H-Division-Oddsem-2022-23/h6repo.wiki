@@ -8,6 +8,6 @@ PUGH CHART
 |Ease of use|4|+|+|datum|++|
 |Maintanance|5|+|--|datum|-|
 |Space|5|++|+|datum|+|
-|+ Score|      |38|25|0|21|
+|+ Score|      |49|25|0|21|
 |- Score|         |8|13|0|18|
 |Total|  | 30|12|0|3|
