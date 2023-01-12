@@ -17,20 +17,20 @@ PUGH CHART
 
 |Subsystem 1 | Subsystem 2 | Subsystem 3 |
 |-----|-----|-----|
-|Data |   |    |
-|Spatial| |   |
-| Energy|  |   |
+|Data interaction|   |    |
+|Spatial interaction| |   |
+| Energy interaction|  |   |
 
 
 |Subsystem 2 | Subsystem 1 | Subsystem 3|
 |----|-----|-----|
-|Data |   |   |
-|Spatial|   |   |
-|Energy|   |   |
+|Data interaction |   |   |
+|Spatial interaction|   |   |
+|Energy interaction|   |   |
 
 |Subsystem 3 | Subsystem 1 | Subsystem 2|
 |----|-----|-----|
-|Data |   |   |
-|Spatial |   |   |
-|Energy|   |   |
+|Data interaction|   |   |
+|Spatial interaction |   |   |
+|Energy interaction|   |   |
 
