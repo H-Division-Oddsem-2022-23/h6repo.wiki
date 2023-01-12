@@ -11,3 +11,26 @@ PUGH CHART
 |+ Score|      |49|25|0|21|
 |- Score|         |4|13|0|18|
 |Total|  | 49|12|0|3|
+
+
+##Interactive Subsystems
+
+|Subsystem 1 | Subsystem 2 | Subsystem 3 |
+|-----|-----|-----|
+|Data |   |    |
+|Spatial| |   |
+| Energy|  |   |
+
+
+|Subsystem 2 | Subsystem 1 | Subsystem 3|
+|----|-----|-----|
+|Data |   |   |
+|Spatial|   |   |
+|Energy|   |   |
+
+|Subsystem 3 | Subsystem 1 | Subsystem 2|
+|----|-----|-----|
+|Data |   |   |
+|Spatial |   |   |
+|Energy|   |   |
+
