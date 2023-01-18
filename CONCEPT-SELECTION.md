@@ -15,20 +15,20 @@ PUGH CHART
 
 ##Interactive Subsystems
 
-|Subsystem 1 | Subsystem 2 | Subsystem 3 |
+|Smart control | Billing | Display |
 |-----|-----|-----|
 |Data interaction|   |    |
 |Spatial interaction| |   |
 | Material  interaction|  |   |
 
 
-|Subsystem 2 | Subsystem 1 | Subsystem 3|
+|Billing | Smart control | Display|
 |----|-----|-----|
 |Data interaction |   |   |
 |Spatial interaction|   |   |
 |Material interaction|   |   |
 
-|Subsystem 3 | Subsystem 1 | Subsystem 2|
+|Display | Smart control | Billing|
 |----|-----|-----|
 |Data interaction|   |   |
 |Spatial interaction |   |   |
