@@ -15,22 +15,22 @@ PUGH CHART
 ## Finalized design
 ![image](https://user-images.githubusercontent.com/120110651/213133644-cad53fa8-832f-4156-b329-1a47723e6969.png)
 
-##Interactive Subsystems
+## Interactive Subsystems
 
-|Smart control | Billing | Display |
+|Smart control unit | Billing unit | Display unit |
 |-----|-----|-----|
 |Data interaction|  no |   Yes |
 |Spatial interaction| no|  no |
 | Material  interaction| no | no  |
 
 
-|Billing | Smart control | Display|
+|Billing unit| Smart control unit | Display unit|
 |----|-----|-----|
 |Data interaction |  no | yes  |
 |Spatial interaction|  no |no   |
 |Material interaction| no  | no  |
 
-|Display | Smart control | Billing|
+|Display unit | Smart control unit| Billing unit|
 |----|-----|-----|
 |Data interaction| yes  |  yes |
 |Spatial interaction | no  | no  |
