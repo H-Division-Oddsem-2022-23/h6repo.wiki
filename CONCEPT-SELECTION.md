@@ -1,5 +1,5 @@
 PUGH CHART
-|Design Objectives|weight|Design 1(varun)|Design 2(Maithili)|Design 3(Shravani)|Design 4(shreya)|
+|Design Objectives|weight|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-----------|------------|--------------|-------------|---------------|
 |Asesthetics|4|++|+|datum|-|
 |Cost|3|++|++|datum|-|
@@ -19,18 +19,18 @@ PUGH CHART
 |-----|-----|-----|
 |Data interaction|   |    |
 |Spatial interaction| |   |
-| Energy interaction|  |   |
+| Material  interaction|  |   |
 
 
 |Subsystem 2 | Subsystem 1 | Subsystem 3|
 |----|-----|-----|
 |Data interaction |   |   |
 |Spatial interaction|   |   |
-|Energy interaction|   |   |
+|Material interaction|   |   |
 
 |Subsystem 3 | Subsystem 1 | Subsystem 2|
 |----|-----|-----|
 |Data interaction|   |   |
 |Spatial interaction |   |   |
-|Energy interaction|   |   |
+|Material interaction|   |   |
 
