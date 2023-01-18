@@ -19,20 +19,20 @@ PUGH CHART
 
 |Smart control | Billing | Display |
 |-----|-----|-----|
-|Data interaction|   |    |
-|Spatial interaction| |   |
-| Material  interaction|  |   |
+|Data interaction|  no |   Yes |
+|Spatial interaction| no|  no |
+| Material  interaction| no | no  |
 
 
 |Billing | Smart control | Display|
 |----|-----|-----|
-|Data interaction |   |   |
-|Spatial interaction|   |   |
-|Material interaction|   |   |
+|Data interaction |  no | yes  |
+|Spatial interaction|  no |no   |
+|Material interaction| no  | no  |
 
 |Display | Smart control | Billing|
 |----|-----|-----|
-|Data interaction|   |   |
-|Spatial interaction |   |   |
-|Material interaction|   |   |
+|Data interaction| yes  |  yes |
+|Spatial interaction | no  | no  |
+|Material interaction| no  |  no |
 
