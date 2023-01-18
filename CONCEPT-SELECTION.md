@@ -13,8 +13,7 @@ PUGH CHART
 |Total|  | 49|12|0|3|
 
 ## Finalized design
-![image](https://user-images.githubusercontent.com/120110651/213130137-75dd41f4-77c6-49fd-9311-9fc43b32bccb.png)
-
+![image](https://user-images.githubusercontent.com/120110651/213133644-cad53fa8-832f-4156-b329-1a47723e6969.png)
 
 ##Interactive Subsystems
 
