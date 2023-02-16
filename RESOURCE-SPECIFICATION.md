@@ -43,6 +43,12 @@
                                            =0.048*250
                                            =12g
                                            =0.012kg
+
+# Mass of the total load
+
+               MT=Mb+2Ms+2Mf+
+
+
   
 
                    
