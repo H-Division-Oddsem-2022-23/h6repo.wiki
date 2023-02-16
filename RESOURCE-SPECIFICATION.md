@@ -46,7 +46,37 @@
 
 # Mass of the total load
 
-               MT=Mb+2Ms+2Mf+
+              Total mass=base part+2 side part+2 front part+4 mass of the motor
+                        =0.546+2*0.018+2*0.012+4*0.3
+                        =1.806kg
+
+# Force calculation
+              F=m*mg
+               =1.806*9.8*0.5
+               =8.84kgm/s^2
+
+# Force in newton
+             F=8.84*9.806
+              =86.35N
+
+# Torque calculation
+            T=F*R
+             =86.35*3.5*10^-2
+             =3.022Nm
+
+            considering safety factor=3.022*1.5
+                                     =4.5kgcm
+           
+            corresponding each motor rpm=60rpm
+
+# Power calculation
+            Arduino voltage:5v current
+                           =200mA*4
+                           =800mA
+
+           Power=voltage *Current
+                =
+             
 
 
   
