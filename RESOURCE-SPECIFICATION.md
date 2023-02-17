@@ -75,7 +75,8 @@
                            =800mA
 
            Power=voltage *Current
-                =
+                =5800*10^-3
+                =4wt
              
 
 
