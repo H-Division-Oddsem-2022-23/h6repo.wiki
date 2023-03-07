@@ -70,12 +70,13 @@
             corresponding each motor rpm=60rpm
 
 # Power calculation
-            Arduino voltage:5v current
-                           =200mA*4
+            Arduino voltage:5v 
+                   Current=DC motor(4)
+                          =200mA(4)
                            =800mA
 
-           Power=voltage *Current
-                =5800*10^-3
+           Power watt=voltage *Current
+                =5*800*10^-3
                 =4wt
              
 
